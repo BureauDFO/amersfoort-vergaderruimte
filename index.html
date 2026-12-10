@@ -100,7 +100,7 @@
       "about": {"@id": "https://www.amersfoort-vergaderruimte.nl/#locatie"},
       "primaryImageOfPage": "https://www.amersfoort-vergaderruimte.nl/img/vergaderlocatie-hoevelaken-amersfoort-de-wel.jpg",
       "inLanguage": "nl-NL",
-      "dateModified": "2026-11-30"
+      "dateModified": "2026-12-10"
     }
   ]
 }
@@ -418,6 +418,14 @@ section{padding:64px 0;}
   .studio-card__img{order:-1;flex-basis:auto;min-height:0;aspect-ratio:3/2;}
 }
 
+.studio-card--spaced{margin-top:32px;}
+.more-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;}
+.more-link{display:block;padding:22px 24px;border:1px solid var(--line);border-radius:6px;background:var(--white);text-decoration:none;color:var(--ink);transition:border-color .15s ease;}
+.more-link:hover{border-color:var(--ink);}
+.more-link h3{font-size:1.12rem;margin-bottom:6px;}
+.more-link p{margin:0;color:#4b5075;font-size:.95rem;}
+.more-link span{display:inline-block;margin-top:12px;color:var(--orange-dark);font-weight:600;font-size:.95rem;}
+
 /* superzaal feature */.feature{background:var(--navy-deep);color:var(--white);border-radius:10px;overflow:hidden;margin-top:48px;}
 .feature__grid{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;}
 .feature__text{padding:48px 44px;display:flex;flex-direction:column;justify-content:center;gap:14px;}
@@ -731,7 +739,85 @@ footer nav a:hover{color:var(--teal-soft);}
       </div>
 
       <div id="panel-training" role="tabpanel" aria-labelledby="tab-training" class="tab-panel" hidden>
-        <div class="studio-card">
+        <div class="rooms-grid-sm">
+          <article class="room-card">
+        <div class="room-card__media">
+          <img src="img/vergaderruimte-groot-amersfoort.jpg" alt="Vergaderruimte Groot Amersfoort, Trainingsruimte bij Amersfoort-vergaderruimte.nl in Hoevelaken" width="640" height="480" loading="lazy" decoding="async">
+        </div>
+        <div class="room-card__body">
+          <h3>Vergaderruimte Groot Amersfoort</h3>
+          <p class="room-card__meta">Trainingsruimte &middot; 24 – 30 personen</p>
+          <dl class="room-card__specs">
+            <div><dt>Opstelling</dt><dd>School / theater / U-vorm / toetsopstelling</dd></div>
+            <div><dt>Faciliteiten</dt><dd>Scherm, flipover</dd></div>
+            <div><dt>Prijs</dt><dd>op aanvraag</dd></div>
+          </dl>
+          <a class="btn btn--line" href="mailto:info@dfobv.nl?subject=Offerte%20Vergaderruimte%20Groot%20Amersfoort%20-%20amersfoort-vergaderruimte.nl">Offerte Vergaderruimte Groot Amersfoort</a>
+        </div>
+      </article>
+          <article class="room-card">
+        <div class="room-card__media">
+          <img src="img/vergaderruimte-klein-hoevelaken.jpg" alt="Vergaderruimte Klein Hoevelaken, Trainingsruimte bij Amersfoort-vergaderruimte.nl in Hoevelaken" width="640" height="480" loading="lazy" decoding="async">
+        </div>
+        <div class="room-card__body">
+          <h3>Vergaderruimte Klein Hoevelaken</h3>
+          <p class="room-card__meta">Trainingsruimte &middot; tot 12 personen</p>
+          <dl class="room-card__specs">
+            <div><dt>Opstelling</dt><dd>School / U-vorm / toetsopstelling</dd></div>
+            <div><dt>Faciliteiten</dt><dd>Scherm, flipover</dd></div>
+            <div><dt>Prijs</dt><dd>op aanvraag</dd></div>
+          </dl>
+          <a class="btn btn--line" href="mailto:info@dfobv.nl?subject=Offerte%20Vergaderruimte%20Klein%20Hoevelaken%20-%20amersfoort-vergaderruimte.nl">Offerte Vergaderruimte Klein Hoevelaken</a>
+        </div>
+      </article>
+          <article class="room-card">
+        <div class="room-card__media">
+          <img src="img/vergaderruimte-havik-hoevelaken.jpg" alt="Vergaderruimte Havik, Trainingsruimte bij Amersfoort-vergaderruimte.nl in Hoevelaken" width="640" height="480" loading="lazy" decoding="async">
+        </div>
+        <div class="room-card__body">
+          <h3>Vergaderruimte Havik</h3>
+          <p class="room-card__meta">Trainingsruimte &middot; tot 17 personen</p>
+          <dl class="room-card__specs">
+            <div><dt>Opstelling</dt><dd>School / U-vorm / toetsopstelling</dd></div>
+            <div><dt>Faciliteiten</dt><dd>Scherm, flipover</dd></div>
+            <div><dt>Prijs</dt><dd>op aanvraag</dd></div>
+          </dl>
+          <a class="btn btn--line" href="mailto:info@dfobv.nl?subject=Offerte%20Vergaderruimte%20Havik%20-%20amersfoort-vergaderruimte.nl">Offerte Vergaderruimte Havik</a>
+        </div>
+      </article>
+          <article class="room-card">
+        <div class="room-card__media">
+          <img src="img/vergaderruimte-koppelpoort-hoevelaken.jpg" alt="Vergaderruimte Koppelpoort, Trainingsruimte bij Amersfoort-vergaderruimte.nl in Hoevelaken" width="640" height="480" loading="lazy" decoding="async">
+        </div>
+        <div class="room-card__body">
+          <h3>Vergaderruimte Koppelpoort</h3>
+          <p class="room-card__meta">Trainingsruimte &middot; 15 – 18 personen</p>
+          <dl class="room-card__specs">
+            <div><dt>Opstelling</dt><dd>School / U-vorm / toetsopstelling</dd></div>
+            <div><dt>Faciliteiten</dt><dd>Scherm, flipover</dd></div>
+            <div><dt>Prijs</dt><dd>op aanvraag</dd></div>
+          </dl>
+          <a class="btn btn--line" href="mailto:info@dfobv.nl?subject=Offerte%20Vergaderruimte%20Koppelpoort%20-%20amersfoort-vergaderruimte.nl">Offerte Vergaderruimte Koppelpoort</a>
+        </div>
+      </article>
+          <article class="room-card">
+        <div class="room-card__media">
+          <img src="img/vergaderruimte-lange-jan-hoevelaken.jpg" alt="Vergaderruimte Lange Jan, Trainingsruimte bij Amersfoort-vergaderruimte.nl in Hoevelaken" width="640" height="480" loading="lazy" decoding="async">
+        </div>
+        <div class="room-card__body">
+          <h3>Vergaderruimte Lange Jan</h3>
+          <p class="room-card__meta">Trainingsruimte &middot; tot 17 personen</p>
+          <dl class="room-card__specs">
+            <div><dt>Opstelling</dt><dd>School / U-vorm / toetsopstelling</dd></div>
+            <div><dt>Faciliteiten</dt><dd>Scherm, flipover</dd></div>
+            <div><dt>Prijs</dt><dd>op aanvraag</dd></div>
+          </dl>
+          <a class="btn btn--line" href="mailto:info@dfobv.nl?subject=Offerte%20Vergaderruimte%20Lange%20Jan%20-%20amersfoort-vergaderruimte.nl">Offerte Vergaderruimte Lange Jan</a>
+        </div>
+      </article>
+        </div>
+
+        <div class="studio-card studio-card--spaced">
           <div class="studio-card__icon">
             <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"></path><path d="M6 12v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"></path></svg>
           </div>
@@ -743,10 +829,7 @@ footer nav a:hover{color:var(--teal-soft);}
               <div><dt>Mogelijkheden</dt><dd>Vaste of wisselende ruimte, meerdaagse trajecten, maatwerkafspraken</dd></div>
               <div><dt>Prijs</dt><dd>op aanvraag</dd></div>
             </dl>
-            <div class="cta__actions">
-              <a class="btn btn--orange" href="/trainingsruimte-amersfoort/">Bekijk de trainingsruimtes</a>
-              <a class="btn btn--outline" href="mailto:info@dfobv.nl?subject=Arrangement%20voor%20opleiders%20-%20amersfoort-vergaderruimte.nl">Vraag naar de mogelijkheden</a>
-            </div>
+            <a class="btn btn--orange" href="mailto:info@dfobv.nl?subject=Arrangement%20voor%20opleiders%20-%20amersfoort-vergaderruimte.nl">Vraag naar de mogelijkheden</a>
           </div>
         </div>
       </div>
@@ -902,6 +985,22 @@ footer nav a:hover{color:var(--teal-soft);}
         <summary>Is er ook een studio voor webinars of livestreams?</summary>
         <p>Ja, er is een webinarstudio aanwezig voor het opnemen en livestreamen van webinars, video's en presentaties. De technische mogelijkheden en beschikbaarheid bespreken we graag vrijblijvend met je.</p>
       </details>
+    </div>
+  </div>
+</section>
+
+<section class="section--soft" id="meer-informatie">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Meer informatie</h2>
+      <p>Lees meer over de mogelijkheden per type bijeenkomst.</p>
+    </div>
+    <div class="more-links">
+      <a class="more-link" href="/trainingsruimte-amersfoort/">
+        <h3>Trainingsruimte Amersfoort</h3>
+        <p>Vijf trainingsruimtes voor 12 tot 30 deelnemers, opstellingen, arrangementen voor opleiders en catering.</p>
+        <span>Naar de pagina &rsaquo;</span>
+      </a>
     </div>
   </div>
 </section>
